@@ -1,4 +1,4 @@
-export const CONTACT_EMAIL = "briefings@militek.example";
+export const CONTACT_EMAIL = "harshalyadav2006@gmail.com";
 export const BRIEFING_HREF = `mailto:${CONTACT_EMAIL}?subject=Briefing%20request`;
 
 export const systems = [
